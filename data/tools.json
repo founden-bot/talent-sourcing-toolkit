@@ -6259,5 +6259,23 @@
     "format": null,
     "caution": [],
     "review": null
+  },
+  {
+    "name": "AI Layoffs & US WARN Act Tracker",
+    "url": "https://ailayoffs.org/upcoming-layoffs",
+    "section": "📈 Talent Intelligence",
+    "subsection": null,
+    "desc": "Daily normalized US WARN Act layoff and facility closure filings across 43 states and DC (60 to 90 days advance notice before separation dates) plus a source-cited AI layoffs register. Free live search, Slack/Teams RSS feed, and MCP server; self-serve CSV & API Data Pass for bulk sourcing exports.",
+    "pricing": "freemium",
+    "favorite": false,
+    "new_2026": true,
+    "status": "active",
+    "region": [
+      "us",
+      "global"
+    ],
+    "format": null,
+    "caution": [],
+    "review": null
   }
 ]
